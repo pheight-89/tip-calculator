@@ -12,7 +12,7 @@ export const BillInput = (props) => {
       <h2 className="text-neutral-grey-500 font-semibold">Bill</h2>
       <div className="relative">
         <span className="absolute left-3 top-1/2 -translate-y-1/2">
-          <img src={moneyIcon} alt="" />
+          <img src={moneyIcon} alt="currency icon in USD" />
         </span>
         <input
           type="text"

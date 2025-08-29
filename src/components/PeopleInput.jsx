@@ -26,7 +26,7 @@ export const PeopleInput = (props) => {
       </div>
       <div className="relative">
         <span className="absolute left-3 top-1/2 -translate-y-1/2">
-          <img src={peopleIcon} alt="" />
+          <img src={peopleIcon} alt="icon that shows a human bust" />
         </span>
         <input
           type="text"

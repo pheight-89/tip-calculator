@@ -1,5 +1,3 @@
-import { useState } from "react";
-
 export const CustomTip = (props) => {
   const { customValue, change } = props;
 
